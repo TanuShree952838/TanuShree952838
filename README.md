@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Tanushree Sharma 👋
 
-<!--
-**TanuShree952838/TanuShree952838** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Specialist AI Engineer | LLMs | Voice AI | RAG & MCP | Cloud
 
-Here are some ideas to get you started:
+I'm a Specialist AI Engineer with 4+ years of experience designing, building, and shipping production AI systems, conversational voice agents, and scalable full-stack web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🤖 Experienced in LLM workflows, multilingual voice AI agents, RAG pipelines, MCP tool registries, and backend microservices
+* 🏗️ Previously built AI and payment systems across SabPaisa, UnleashX, and FRSLabs
+* ✍️ Freelance technical writer and AI evaluator sharing practical insights on modern AI engineering
+* 💻 Core Stack: Python, FastAPI, Django, Next.js, React, TypeScript, LLMs, Claude, Gemini, RAG, MCP, GCP, AWS
+* 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/tanushree--sharma/)**
+
+---
+
+## 🛠️ Tech Stack
+
+**AI, LLMs & Agentic Workflows**
+
+![LLMs](https://img.shields.io/badge/LLMs-1F2937?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG%20Pipelines-0F766E?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP%20(Model%20Context%20Protocol)-4F46E5?style=for-the-badge)
+![Voice AI](https://img.shields.io/badge/Voice%20AI%20%2F%20ElevenLabs-111827?style=for-the-badge)
+![Vertex AI](https://img.shields.io/badge/Vertex%20AI-1A73E8?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-0EA5E9?style=for-the-badge)
+
+**Backend, Frontend, Data & Cloud**
+
+[![Tech Stack](https://skillicons.dev/icons?i=python,fastapi,django,nextjs,react,ts,postgres,mysql,mongodb,redis,docker,gcp,aws,git)](https://skillicons.dev)
+
+---
+
+## 📊 GitHub Stats
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TanuShree952838&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/TanuShree952838)
+[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanuShree952838&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/TanuShree952838)
+
+---
+
+## 🔥 Contribution Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=TanuShree952838&theme=tokyonight&hide_border=true)](https://github.com/TanuShree952838)
+
+---
+
+## 🏆 GitHub Trophies
+
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=TanuShree952838&theme=tokyonight&no-frame=true&column=6)](https://github.com/TanuShree952838)
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanushree--sharma/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TanuShree952838)
