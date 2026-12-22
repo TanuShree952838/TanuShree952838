@@ -1,13 +1,13 @@
 # Hi, I'm Tanushree Sharma 👋
 
-### Specialist AI Engineer | LLMs | Voice AI | RAG & MCP | Cloud
+### Specialist AI Engineer | Full-Stack | LLMs | Voice AI | RAG & MCP
 
-I'm a Specialist AI Engineer with 4+ years of experience designing, building, and shipping production AI systems, conversational voice agents, and scalable full-stack web applications.
+I'm a Specialist AI & Full-Stack Engineer with 4+ years of experience designing, building, and shipping production AI systems, conversational voice agents, scalable backend microservices, and modern frontend web applications.
 
-* 🤖 Experienced in LLM workflows, multilingual voice AI agents, RAG pipelines, MCP tool registries, and backend microservices
-* 🏗️ Previously built AI and payment systems across SabPaisa, UnleashX, and FRSLabs
-* ✍️ Freelance technical writer and AI evaluator sharing practical insights on modern AI engineering
-* 💻 Core Stack: Python, FastAPI, Django, Next.js, React, TypeScript, LLMs, Claude, Gemini, RAG, MCP, GCP, AWS
+* 🤖 Experienced in LLM workflows, multilingual voice AI agents, RAG pipelines, and MCP tool registries
+* 🏗️ Built fintech/payment integrations at **SabPaisa**, voice AI agents at **UnleashX**, and full-stack web apps & verification pipelines at **FRSLabs**
+* 🎨 Comfortable across the full stack—from Python/FastAPI backends and cloud infrastructure to React, Next.js, and TypeScript frontends
+* ✍️ Freelance AI & development contributor working on **LLM/model training, rubric writing, AI evaluation, and technical writing**
 * 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/tanushree--sharma/)**
 
 ---
