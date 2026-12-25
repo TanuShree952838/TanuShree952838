@@ -4,8 +4,7 @@
 
 ### Specialist AI Engineer · Full-Stack · LLMs · Voice AI · RAG & MCP
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-tanushree952838.github.io-2EE6A6?style=for-the-badge&logo=githubpages&logoColor=0D1117)](https://tanushree952838.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=2EE6A6)](https://www.linkedin.com/in/tanushree--sharma/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tanushree952838.github.io-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://tanushree952838.github.io)&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanushree%20Sharma-0F172A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanushree--sharma/)
 
 </div>
 
