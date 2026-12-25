@@ -6,7 +6,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-tanushree952838.github.io-2EE6A6?style=for-the-badge&logo=githubpages&logoColor=black)](https://tanushree952838.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanushree--sharma/)
-[![Steplio demo](https://img.shields.io/badge/Steplio-demo%20video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=grYHX3bBPEc)
 
 </div>
 
