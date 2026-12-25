@@ -25,14 +25,14 @@ I'm a Specialist AI & Full-Stack Engineer with 4+ years of experience designing,
 
 **AI, LLMs & Agentic Workflows**
 
-![LLMs](https://img.shields.io/badge/LLMs-161B22?style=for-the-badge&logo=openai&logoColor=2EE6A6)
-![Claude](https://img.shields.io/badge/Claude-161B22?style=for-the-badge&logo=anthropic&logoColor=2EE6A6)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-161B22?style=for-the-badge&logo=googlegemini&logoColor=2EE6A6)
-![RAG](https://img.shields.io/badge/RAG%20Pipelines-161B22?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP%20(Model%20Context%20Protocol)-161B22?style=for-the-badge)
-![Voice AI](https://img.shields.io/badge/Voice%20AI%20%2F%20ElevenLabs-161B22?style=for-the-badge)
-![Vertex AI](https://img.shields.io/badge/Vertex%20AI-161B22?style=for-the-badge&logo=googlecloud&logoColor=2EE6A6)
-![Langfuse](https://img.shields.io/badge/Langfuse-161B22?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-0F172A?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-0F172A?style=for-the-badge&logo=anthropic&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-0F172A?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG%20Pipelines-0F172A?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP%20(Model%20Context%20Protocol)-0F172A?style=for-the-badge)
+![Voice AI](https://img.shields.io/badge/Voice%20AI%20%2F%20ElevenLabs-0F172A?style=for-the-badge)
+![Vertex AI](https://img.shields.io/badge/Vertex%20AI-0F172A?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-0F172A?style=for-the-badge)
 
 **Backend, Frontend, Data & Cloud**
 
@@ -55,8 +55,6 @@ I'm a Specialist AI & Full-Stack Engineer with 4+ years of experience designing,
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2EE6A6?style=for-the-badge&logo=githubpages&logoColor=0D1117)](https://tanushree952838.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=2EE6A6)](https://www.linkedin.com/in/tanushree--sharma/)
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=2EE6A6)](https://github.com/TanuShree952838)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tanushree952838.github.io-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://tanushree952838.github.io)&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanushree%20Sharma-0F172A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanushree--sharma/)&nbsp;&nbsp;&nbsp;[![GitHub](https://img.shields.io/badge/GitHub-TanuShree952838-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TanuShree952838)&nbsp;&nbsp;&nbsp;[![Commudle](https://img.shields.io/badge/Commudle-Tanushree-0F172A?style=for-the-badge&logoColor=white)](https://www.commudle.com/users/Tanushree)
 
 </div>
