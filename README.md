@@ -1,6 +1,16 @@
+<div align="center">
+
 # Hi, I'm Tanushree Sharma 👋
 
-### Specialist AI Engineer | Full-Stack | LLMs | Voice AI | RAG & MCP
+### Specialist AI Engineer · Full-Stack · LLMs · Voice AI · RAG & MCP
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-tanushree952838.github.io-2EE6A6?style=for-the-badge&logo=githubpages&logoColor=black)](https://tanushree952838.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanushree--sharma/)
+[![Steplio demo](https://img.shields.io/badge/Steplio-demo%20video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=grYHX3bBPEc)
+
+</div>
+
+---
 
 I'm a Specialist AI & Full-Stack Engineer with 4+ years of experience designing, building, and shipping production AI systems, conversational voice agents, scalable backend microservices, and modern frontend web applications.
 
@@ -8,6 +18,7 @@ I'm a Specialist AI & Full-Stack Engineer with 4+ years of experience designing,
 * 🏗️ Built fintech/payment integrations at **SabPaisa**, voice AI agents at **UnleashX**, and full-stack web apps & verification pipelines at **FRSLabs**
 * 🎨 Comfortable across the full stack—from Python/FastAPI backends and cloud infrastructure to React, Next.js, and TypeScript frontends
 * ✍️ Freelance AI & development contributor working on **LLM/model training, rubric writing, AI evaluation, and technical writing**
+* 🌐 See my work, interactive demos and experience at **[tanushree952838.github.io](https://tanushree952838.github.io)**
 * 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/tanushree--sharma/)**
 
 ---
@@ -21,6 +32,7 @@ I'm a Specialist AI & Full-Stack Engineer with 4+ years of experience designing,
 | **[CookFlow](https://github.com/TanuShree952838/CookFlow)** | Turns "what should I eat today?" into a timed cooking to-do list with a missing-only grocery list, substitutions and a budget check. | Gemini |
 | **[support-agent](https://github.com/TanuShree952838/support-agent)** | AI customer-support agent: Gmail to grounded reply, a real Jira ticket and a sent update, behind one human approval. | LLM agents, Jira, Gmail |
 | **[zoo-mammal-orchestrator](https://github.com/TanuShree952838/zoo-mammal-orchestrator)** | Local orchestrator with two sub-agents that name five zoo mammals and count their legs. | Multi-agent orchestration |
+| **[Eshop](https://github.com/TanuShree952838/Eshop)** | A Django e-commerce website: browse the product catalogue, fill a shopping cart, then send it through an order-confirmation step. | Python, Django |
 | **[pgadmin-lite](https://github.com/TanuShree952838/pgadmin-lite)** | A lighter, friendlier web UI for PostgreSQL, aimed at non-technical users. | Full-stack web |
 
 ---
@@ -44,26 +56,23 @@ I'm a Specialist AI & Full-Stack Engineer with 4+ years of experience designing,
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub at a glance
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TanuShree952838&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/TanuShree952838)
-[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanuShree952838&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/TanuShree952838)
+<div align="center">
 
----
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TanuShree952838&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/TanuShree952838)
+[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanuShree952838&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/TanuShree952838)
 
-## 🔥 Contribution Streak
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=TanuShree952838&theme=tokyonight&hide_border=true)](https://github.com/TanuShree952838)
-
----
-
-## 🏆 GitHub Trophies
-
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=TanuShree952838&theme=tokyonight&no-frame=true&column=6)](https://github.com/TanuShree952838)
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-2EE6A6?style=for-the-badge&logo=githubpages&logoColor=black)](https://tanushree952838.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanushree--sharma/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TanuShree952838)
+
+</div>
