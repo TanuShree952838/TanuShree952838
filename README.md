@@ -12,6 +12,19 @@ I'm a Specialist AI & Full-Stack Engineer with 4+ years of experience designing,
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[Steplio](https://github.com/TanuShree952838/steplio)** · [▶ demo video](https://www.youtube.com/watch?v=grYHX3bBPEc) · [live](https://steplio-945919980205.asia-south1.run.app) | Free-first visual learning that **teaches first, then checks**. Lessons are generated step by step, wrong answers get specific feedback and three hint levels, and Indian English and Hindi voices are built in. Guest-only, strict CSP, 269 automated tests. Built for the Gemini 4 Sprints Delhi hackathon. | Gemini on Vertex AI, FastAPI, vanilla JS, Cloud Run, Firestore |
+| **[RAAHI](https://github.com/TanuShree952838/raahi)** | An agentic, grounded Delhi commute planner. | Elasticsearch, Gemini |
+| **[CookFlow](https://github.com/TanuShree952838/CookFlow)** | Turns "what should I eat today?" into a timed cooking to-do list with a missing-only grocery list, substitutions and a budget check. | Gemini |
+| **[support-agent](https://github.com/TanuShree952838/support-agent)** | AI customer-support agent: Gmail to grounded reply, a real Jira ticket and a sent update, behind one human approval. | LLM agents, Jira, Gmail |
+| **[zoo-mammal-orchestrator](https://github.com/TanuShree952838/zoo-mammal-orchestrator)** | Local orchestrator with two sub-agents that name five zoo mammals and count their legs. | Multi-agent orchestration |
+| **[pgadmin-lite](https://github.com/TanuShree952838/pgadmin-lite)** | A lighter, friendlier web UI for PostgreSQL, aimed at non-technical users. | Full-stack web |
+
+---
+
 ## 🛠️ Tech Stack
 
 **AI, LLMs & Agentic Workflows**
